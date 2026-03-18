@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Windows build artifacts
+windows/**/*.vcxproj
+windows/**/*.vcxproj.filters
+windows/**/*.sln
+windows/**/CMakeFiles/
+windows/**/cmake_install.cmake
+windows/CMakeCache.txt
+.flutter-plugins
